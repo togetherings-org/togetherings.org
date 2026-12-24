@@ -1,6 +1,6 @@
 /* Both pages' styles. Teal is Togetherings, plum is Faya Games, and sun is Faya Spot: the same colours as on
    faya.games (site/site.css in togetherings-org.github.io). Text is 4.5:1 or more against its background. */
-:root{--bg:#fff5e4;--ink:#1f2a36;--muted:#4f5b67;--teal:#0f5257;--link:#0f5e64;color-scheme:light dark}
+:root{--bg:#f3f9f8;--ink:#1f2a36;--muted:#4f5b67;--teal:#0f5257;--link:#0f5e64;color-scheme:light dark}
 @media(prefers-color-scheme:dark){
 :root{--bg:#12171d;--ink:#fff;--muted:#fff;--link:#8fd3cf}
 }
