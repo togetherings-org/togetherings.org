@@ -1,8 +1,9 @@
 # Notes for working on this repository
 
 - The website of Togetherings, the organization: two pages by hand, no build step. README.md says how it works.
-- The only script is the theme chooser's (`site/theme.js`), and the pages work without it. Dark colours stay in the
-  stylesheet's one dark `@media` rule, which the script turns on or off.
+- The only scripts are the theme chooser's (`site/theme.js`) and December's snow (`site/snow.js`), and the pages work without
+  them. Dark colours stay in the stylesheet's one dark `@media` rule, which the theme chooser turns on or off. The website of
+  Faya Games (togetherings-org.github.io) has the same `site/snow.js`: change both together.
 - `site/index.html` and `site/fr/index.html` keep the same parts and links in the same order (a test checks): change both.
   English and French only, unless the owner says so.
 - Words people see: plain words, sentence case, active voice, and the Oxford comma in English lists (not in French). We're

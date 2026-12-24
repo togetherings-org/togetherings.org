@@ -37,6 +37,13 @@ class Site(unittest.TestCase):
         self.assertEqual(english[1:], self.pages["fr"].links[1:])  # the first is the other language
         self.assertEqual((self.pages["en"].links[0], self.pages["fr"].links[0]), ("fr/", "../"))
 
+    def test_the_snow_has_a_hidden_box_beside_the_theme(self):
+        for lang, word in (("en", "Snow"), ("fr", "Neige")):
+            text = self.pages[lang].text
+            self.assertIn('snow.js" defer></script>', text)
+            line = re.search(r'<p class="theme" hidden>.*</p>', text).group()
+            self.assertIn(f'<label class="snow" hidden><input type="checkbox" id="snow" autocomplete="off"> {word}</label>', line)
+
     def test_every_file_is_there(self):
         for lang, page in self.pages.items():
             for name in page.files:

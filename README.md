@@ -4,9 +4,10 @@ The website of **Togetherings**, at **https://togetherings.org/** (and `/fr/` in
 projects: [Faya Games](https://faya.games/) and [Faya Spot](https://github.com/togetherings-org/faya-spot).
 
 ## How it works
-Two pages, in English (`site/index.html`) and French (`site/fr/index.html`), that share `site/style.css` and
-`site/theme.js` (the theme chooser: auto, light, or dark). There's nothing to build: change the files, and open them in a
-browser to see them. Keep the same parts and links in both languages, in the same order (a test checks).
+Two pages, in English (`site/index.html`) and French (`site/fr/index.html`), that share `site/style.css`,
+`site/theme.js` (the theme chooser: auto, light, or dark), and `site/snow.js` (falling snow in December, with a box beside the
+theme chooser to turn it off; it starts off for anyone whose device asks for less motion). There's nothing to build: change the
+files, and run `python3 -m http.server -d site` to see them in a browser. Keep the same parts and links in both languages, in the same order (a test checks).
 
 [`pages.yml`](.github/workflows/pages.yml) publishes `site/` on GitHub Pages when it changes on `main`.
 

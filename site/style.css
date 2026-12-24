@@ -82,3 +82,13 @@ footer .last{max-width:none;margin-top:1rem}
 .last .theme{margin:0}
 .last .theme[hidden]+p{margin-right:auto}
 }
+/* December's snow (snow.js): over the whole page, never in the way of a click, a tap, or selecting text. Its box is
+   beside the theme chooser. */
+body{position:relative}
+.snowfall{position:absolute;top:0;left:0;width:100%;height:100%;overflow:hidden;pointer-events:none;z-index:10}
+.snowfall canvas{position:absolute;top:0;left:0;width:100%}
+@media print{.snowfall{display:none}}
+.snow{display:inline-block;margin-right:1.4rem;padding:.3rem 0;cursor:pointer}
+.snow[hidden]{display:none}
+.snow input{width:1.15rem;height:1.15rem;margin:0 .2rem 0 0;vertical-align:-.2rem;accent-color:#fff}
+.snow input:focus-visible{outline:3px solid #fff;outline-offset:2px}
