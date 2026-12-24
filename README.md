@@ -20,8 +20,8 @@ same order (a test checks).
 ## Working on it
 Changes reach `main` through pull requests. Run the tests with `python3 -m unittest discover -s tests`.
 
-## Licence
-The code and words are under the [MIT licence](LICENSE). The Togetherings, Faya Games, and Faya Spot logos (in `site/images/`,
+## License
+The code and words are under the [MIT license](LICENSE). The Togetherings, Faya Games, and Faya Spot logos (in `site/images/`,
 and the people around a fire drawn in the pages) aren't: you can use them to link to our projects or write about them, but not
 as the logo of something else.
 
