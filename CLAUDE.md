@@ -1,6 +1,8 @@
 # Notes for working on this repository
 
-- The website of Togetherings, the organization: two pages by hand, no build step, no JavaScript. README.md says how it works.
+- The website of Togetherings, the organization: two pages by hand, no build step. README.md says how it works.
+- The only script is the theme chooser's (`site/theme.js`), and the pages work without it. Dark colours stay in the
+  stylesheet's one dark `@media` rule, which the script turns on or off.
 - `site/index.html` and `site/fr/index.html` keep the same parts and links in the same order (a test checks): change both.
   English and French only, unless the owner says so.
 - Words people see: plain words, sentence case, active voice, and the Oxford comma in English lists (not in French). We're
